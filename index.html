@@ -264,10 +264,12 @@ small{color:var(--mute)}
     <div id="pub" class="pgrid"></div></div>
   <section class="seksi" id="seksiLahan">
     <header><h2>Perubahan lahan sebelum dan sesudah gempa <span id="lahanTag"></span></h2><span class="meta" id="lahanMeta"></span></header>
-    <p class="lead">Dihitung di Google Earth Engine dengan membandingkan citra Sentinel‑2 (NDVI) dan Sentinel‑1 (radar) sebelum dan sesudah 15 Agustus 2026. Vegetasi berkurang tajam di lereng sering menandakan longsor; perubahan radar menandakan permukaan berubah (runtuhan, longsor, atau tanah terbuka). Ini indikasi awal, bukan kepastian kerusakan.</p>
+    <p class="lead">Dihitung di Google Earth Engine dari citra Sentinel‑2 (NDVI, BSI, NDBI, MNDWI) dan Sentinel‑1 (radar) sebelum dan sesudah 15 Agustus 2026. Perubahan optik dibandingkan dengan periode yang sama tahun 2025 agar penurunan kehijauan karena musim kemarau tidak terhitung sebagai dampak gempa. Vegetasi hilang di lereng curam dengan tanah terbuka bertambah adalah kandidat longsor; perubahan radar menandakan permukaan berubah. Ini indikasi awal yang perlu dicek dengan citra resolusi tinggi atau data lapangan.</p>
     <div class="stat3" id="lahanStat"></div>
     <div class="duo">
       <div><h3>Indikasi vegetasi hilang (ha)</h3><div id="lahanVeg"></div></div>
+      <div><h3>Kandidat longsor (ha)</h3><div id="lahanLongsor"></div></div>
+      <div><h3>Tanah terbuka bertambah (ha)</h3><div id="lahanBsi"></div></div>
       <div><h3>Indikasi perubahan radar Sentinel‑1 (ha)</h3><div id="lahanSar"></div></div>
     </div>
   </section>
@@ -702,13 +704,18 @@ fetch(GEE_LAYERS_URL,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject())
 const fha=v=>Math.round(v).toLocaleString('id-ID');
 function renderLahan(st){
   GEE_STATS=st; const K=st.kecamatan||[];
+  const bars=(key,warna)=>{const mx=Math.max(1,...K.map(k=>k[key]||0));
+    return K.slice().sort((a,b)=>(b[key]||0)-(a[key]||0)).map(k=>`<div class="hbar"><span>${k.kecamatan}</span><span class="tr"><i style="width:${100*(k[key]||0)/mx}%;background:${warna}"></i></span><b>${fha(k[key]||0)}</b></div>`).join('')};
   document.getElementById('lahanTag').innerHTML=st.contoh?'<span class="tag-contoh">DATA CONTOH</span>':'';
   document.getElementById('lahanMeta').textContent=(st.metode?('Sebelum '+st.metode.sebelum+' · sesudah '+st.metode.sesudah+' · '):'')+(st.diperbarui?'diperbarui '+new Date(st.diperbarui).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):'');
   const tv=K.reduce((a,k)=>a+(k.ha_vegetasi_turun||0),0), ts=K.reduce((a,k)=>a+(k.ha_sar_berubah||0),0), tl=K.reduce((a,k)=>a+(k.luas_ha||0),0);
-  document.getElementById('lahanStat').innerHTML=`<div><b>${fha(tv)}</b><small>ha indikasi vegetasi hilang</small></div><div><b>${fha(ts)}</b><small>ha perubahan radar</small></div><div><b>${tl?(100*(tv+ts)/tl).toFixed(1).replace('.',','):'–'}%</b><small>dari luas kabupaten</small></div>`;
-  const bars=(key,warna)=>{const mx=Math.max(1,...K.map(k=>k[key]||0));
-    return K.slice().sort((a,b)=>(b[key]||0)-(a[key]||0)).map(k=>`<div class="hbar"><span>${k.kecamatan}</span><span class="tr"><i style="width:${100*(k[key]||0)/mx}%;background:${warna}"></i></span><b>${fha(k[key]||0)}</b></div>`).join('')};
-  document.getElementById('lahanVeg').innerHTML=bars('ha_vegetasi_turun','#a6611a')+`<small>Piksel dengan penurunan NDVI ≤ ${st.metode?st.metode.ambang_dndvi:'-0,15'}.</small>`;
+  const tlg=K.reduce((a,k)=>a+(k.ha_kandidat_longsor||0),0), ada=K.some(k=>'ha_kandidat_longsor' in k);
+  document.getElementById('lahanStat').innerHTML=`<div><b>${fha(tv)}</b><small>ha indikasi vegetasi hilang</small></div>`+(ada?`<div><b>${fha(tlg)}</b><small>ha kandidat longsor</small></div>`:`<div><b>${fha(ts)}</b><small>ha perubahan radar</small></div>`)+`<div><b>${tl?(100*(tv+ts)/tl).toFixed(1).replace('.',','):'–'}%</b><small>dari luas kabupaten</small></div>`;
+  const M=st.metode||{};
+  const kosong='<small>Kolom ini muncul setelah skrip update_gee.py versi baru dijalankan.</small>';
+  document.getElementById('lahanLongsor').innerHTML=ada?bars('ha_kandidat_longsor','#d7301f')+`<small>Vegetasi hilang (ΔNDVI terkoreksi musim ≤ ${M.ambang_dndvi}) di lereng ≥ ${M.ambang_lereng_derajat}° dan BSI naik.</small>`:kosong;
+  document.getElementById('lahanBsi').innerHTML=K.some(k=>'ha_tanah_terbuka' in k)?bars('ha_tanah_terbuka','#8c510a')+`<small>Kenaikan BSI ≥ ${M.ambang_dbsi} (terkoreksi musim).</small>`:kosong;
+  document.getElementById('lahanVeg').innerHTML=bars('ha_vegetasi_turun','#a6611a')+`<small>Piksel bervegetasi dengan penurunan NDVI ≤ ${st.metode?st.metode.ambang_dndvi:'-0,15'}${M.koreksi_musim?' ('+M.koreksi_musim+')':''}.</small>`;
   document.getElementById('lahanSar').innerHTML=bars('ha_sar_berubah','#6d2a86')+`<small>Piksel dengan |log-ratio VV| ≥ ${st.metode?st.metode.ambang_sar_db:3} dB.</small>`;
   gambarLahan();
 }
@@ -721,7 +728,7 @@ function gambarLahan(){
   const warna=v=>v===null?'#ccc':['#fef0d9','#fdcc8a','#fc8d59','#e34a33','#b30000'][Math.min(4,Math.floor(v/mx*4.999))];
   L.geoJSON(BATAS_FC,{style:f=>({color:'#14303f',weight:1,fillColor:warna(pc(f)),fillOpacity:.6}),
     onEachFeature:(f,l)=>{const k=by[f.properties.n.trim().toLowerCase()];
-      l.bindPopup(`<b>Kec. ${f.properties.n}</b><br>${k?`Vegetasi hilang: ${fha(k.ha_vegetasi_turun)} ha<br>Perubahan radar: ${fha(k.ha_sar_berubah)} ha<br>Rata-rata ΔNDVI: ${k.mean_dndvi}<br>Proporsi berubah: ${pc(f).toFixed(1)}% dari ${fha(k.luas_ha)} ha`:'Belum ada statistik GEE'}${GEE_STATS.contoh?'<br><small>DATA CONTOH</small>':''}`)}}).addTo(LY.lahan);
+      l.bindPopup(`<b>Kec. ${f.properties.n}</b><br>${k?`Vegetasi hilang: ${fha(k.ha_vegetasi_turun)} ha<br>Perubahan radar: ${fha(k.ha_sar_berubah)} ha<br>${'ha_kandidat_longsor' in k?`Kandidat longsor: ${fha(k.ha_kandidat_longsor)} ha<br>Tanah terbuka bertambah: ${fha(k.ha_tanah_terbuka)} ha<br>Genangan/air baru: ${fha(k.ha_air_baru)} ha<br>`:''}Rata-rata ΔNDVI: ${k.mean_dndvi}<br>Proporsi berubah: ${pc(f).toFixed(1)}% dari ${fha(k.luas_ha)} ha`:'Belum ada statistik GEE'}${GEE_STATS.contoh?'<br><small>DATA CONTOH</small>':''}`)}}).addTo(LY.lahan);
 }
 fetch(GEE_STATS_URL,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(renderLahan)
   .catch(()=>{document.getElementById('lahanStat').innerHTML='';document.getElementById('lahanVeg').innerHTML=document.getElementById('lahanSar').innerHTML='<small>Statistik GEE menyusul. Buka halaman lewat Live Server/GitHub Pages dan pastikan file data/gee_stats.json ada.</small>'});
