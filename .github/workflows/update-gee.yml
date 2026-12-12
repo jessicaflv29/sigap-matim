@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write               # izin commit hasil ke repo
 
+concurrency:
+  group: update-gee
+  cancel-in-progress: false
+  
 jobs:
   update:
     runs-on: ubuntu-latest
