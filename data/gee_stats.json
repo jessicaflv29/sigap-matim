@@ -1,9 +1,9 @@
 {
  "contoh": false,
- "diperbarui": "2026-12-13T21:32:08+00:00",
+ "diperbarui": "2026-12-14T14:00:38+00:00",
  "metode": {
   "sebelum": "2026-05-01/2026-08-14",
-  "sesudah": "2026-08-16/2026-12-13",
+  "sesudah": "2026-08-16/2026-12-14",
   "koreksi_musim": "difference-in-differences terhadap periode sama 2025",
   "ambang_dndvi": -0.15,
   "ambang_ndvi_awal": 0.3,
@@ -15,7 +15,7 @@
   "scene_s2_sesudah": 62,
   "scene_s2_baseline_2025": [
    49,
-   57
+   59
   ],
   "orbit_s1": "DESCENDING",
   "scene_s1_sebelum": 18,
@@ -25,15 +25,15 @@
   {
    "kecamatan": "Borong",
    "luas_ha": 17718,
-   "ha_vegetasi_turun": 1435,
+   "ha_vegetasi_turun": 1440,
    "ha_kandidat_longsor": 300,
-   "ha_tanah_terbuka": 4807,
+   "ha_tanah_terbuka": 4859,
    "ha_air_baru": 14,
    "ha_sar_berubah": 40,
-   "mean_dndvi": -0.049,
-   "mean_dndbi": 0.071,
+   "mean_dndvi": -0.048,
+   "mean_dndbi": 0.072,
    "mean_dbsi": 0.071,
-   "mean_dmndwi": -0.012
+   "mean_dmndwi": -0.014
   },
   {
    "kecamatan": "Lamba Leda Selatan",
@@ -64,60 +64,60 @@
   {
    "kecamatan": "Sambi Rampas",
    "luas_ha": 27727,
-   "ha_vegetasi_turun": 3953,
-   "ha_kandidat_longsor": 2000,
-   "ha_tanah_terbuka": 9030,
-   "ha_air_baru": 64,
+   "ha_vegetasi_turun": 4001,
+   "ha_kandidat_longsor": 2027,
+   "ha_tanah_terbuka": 9188,
+   "ha_air_baru": 70,
    "ha_sar_berubah": 131,
-   "mean_dndvi": -0.073,
+   "mean_dndvi": -0.074,
    "mean_dndbi": 0.077,
-   "mean_dbsi": 0.077,
-   "mean_dmndwi": -0.001
+   "mean_dbsi": 0.078,
+   "mean_dmndwi": -0.002
   },
   {
    "kecamatan": "Elar",
    "luas_ha": 28001,
-   "ha_vegetasi_turun": 4627,
-   "ha_kandidat_longsor": 2602,
-   "ha_tanah_terbuka": 10377,
+   "ha_vegetasi_turun": 4674,
+   "ha_kandidat_longsor": 2639,
+   "ha_tanah_terbuka": 10488,
    "ha_air_baru": 28,
    "ha_sar_berubah": 109,
    "mean_dndvi": -0.085,
-   "mean_dndbi": 0.082,
+   "mean_dndbi": 0.083,
    "mean_dbsi": 0.084,
    "mean_dmndwi": 0.008
   },
   {
    "kecamatan": "Kota Komba",
    "luas_ha": 35534,
-   "ha_vegetasi_turun": 6845,
-   "ha_kandidat_longsor": 2260,
-   "ha_tanah_terbuka": 15692,
-   "ha_air_baru": 39,
+   "ha_vegetasi_turun": 6938,
+   "ha_kandidat_longsor": 2294,
+   "ha_tanah_terbuka": 15981,
+   "ha_air_baru": 37,
    "ha_sar_berubah": 449,
-   "mean_dndvi": -0.082,
-   "mean_dndbi": 0.096,
-   "mean_dbsi": 0.095,
-   "mean_dmndwi": -0.021
+   "mean_dndvi": -0.083,
+   "mean_dndbi": 0.098,
+   "mean_dbsi": 0.096,
+   "mean_dmndwi": -0.023
   },
   {
    "kecamatan": "Rana Mese",
    "luas_ha": 20930,
-   "ha_vegetasi_turun": 1307,
-   "ha_kandidat_longsor": 274,
-   "ha_tanah_terbuka": 3937,
-   "ha_air_baru": 140,
+   "ha_vegetasi_turun": 1284,
+   "ha_kandidat_longsor": 271,
+   "ha_tanah_terbuka": 3995,
+   "ha_air_baru": 138,
    "ha_sar_berubah": 46,
-   "mean_dndvi": -0.048,
+   "mean_dndvi": -0.047,
    "mean_dndbi": 0.05,
    "mean_dbsi": 0.052,
-   "mean_dmndwi": 0.021
+   "mean_dmndwi": 0.02
   },
   {
    "kecamatan": "Lamba Leda Timur",
    "luas_ha": 10437,
    "ha_vegetasi_turun": 521,
-   "ha_kandidat_longsor": 219,
+   "ha_kandidat_longsor": 220,
    "ha_tanah_terbuka": 2396,
    "ha_air_baru": 5,
    "ha_sar_berubah": 17,
@@ -129,35 +129,35 @@
   {
    "kecamatan": "Elar Selatan",
    "luas_ha": 23364,
-   "ha_vegetasi_turun": 3769,
-   "ha_kandidat_longsor": 1784,
-   "ha_tanah_terbuka": 10655,
+   "ha_vegetasi_turun": 3910,
+   "ha_kandidat_longsor": 1842,
+   "ha_tanah_terbuka": 10912,
    "ha_air_baru": 4,
    "ha_sar_berubah": 46,
-   "mean_dndvi": -0.077,
-   "mean_dndbi": 0.103,
-   "mean_dbsi": 0.099,
-   "mean_dmndwi": -0.032
+   "mean_dndvi": -0.078,
+   "mean_dndbi": 0.105,
+   "mean_dbsi": 0.101,
+   "mean_dmndwi": -0.034
   },
   {
    "kecamatan": "Kota Komba Utara",
    "luas_ha": 15533,
-   "ha_vegetasi_turun": 1548,
-   "ha_kandidat_longsor": 875,
-   "ha_tanah_terbuka": 6288,
-   "ha_air_baru": 8,
+   "ha_vegetasi_turun": 1546,
+   "ha_kandidat_longsor": 872,
+   "ha_tanah_terbuka": 6316,
+   "ha_air_baru": 7,
    "ha_sar_berubah": 19,
    "mean_dndvi": -0.054,
    "mean_dndbi": 0.091,
    "mean_dbsi": 0.09,
-   "mean_dmndwi": -0.035
+   "mean_dmndwi": -0.036
   },
   {
    "kecamatan": "Lamba Leda Utara",
    "luas_ha": 27574,
-   "ha_vegetasi_turun": 3339,
-   "ha_kandidat_longsor": 1497,
-   "ha_tanah_terbuka": 8256,
+   "ha_vegetasi_turun": 3337,
+   "ha_kandidat_longsor": 1496,
+   "ha_tanah_terbuka": 8258,
    "ha_air_baru": 6,
    "ha_sar_berubah": 160,
    "mean_dndvi": -0.067,
@@ -168,15 +168,15 @@
   {
    "kecamatan": "Congkar",
    "luas_ha": 8142,
-   "ha_vegetasi_turun": 725,
+   "ha_vegetasi_turun": 726,
    "ha_kandidat_longsor": 394,
-   "ha_tanah_terbuka": 2582,
+   "ha_tanah_terbuka": 2604,
    "ha_air_baru": 2,
    "ha_sar_berubah": 10,
    "mean_dndvi": -0.062,
-   "mean_dndbi": 0.073,
-   "mean_dbsi": 0.076,
-   "mean_dmndwi": -0.011
+   "mean_dndbi": 0.074,
+   "mean_dbsi": 0.077,
+   "mean_dmndwi": -0.012
   }
  ]
 }
