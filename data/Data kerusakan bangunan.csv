@@ -1,0 +1,414 @@
+ID_OBJ,Jenis_bangunan,Nama_bangunan,X,Y,Kategori_kerusakan,Sumber
+BG-001,Bangunan Gedung,Gedung Mal Pelayanan Publik,-8.805877,120.6111,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+BG-002,Bangunan Gedung,Kantor DPRD Manggarai Timur,-8.754619,120.60825,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+BG-003,Bangunan Gedung,Kantor Bupati,-8.749485,120.60862,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+BG-004,Bangunan Gedung,Pasar Peta ,-8.344833,120.75718,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-001,Fasilitas Kesehatan,Puskesmas Lempang Paji/Pustu Mara Bola,-8.300134,120.593366,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-002,Fasilitas Kesehatan,Puskesmas Lengko Ajang,-8.50649,120.678500,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-003,Fasilitas Kesehatan,Puskesmas Wae Nenda,-8.348088,120.758263,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-004,Fasilitas Kesehatan,RSP Watunggong,-8.367339,120.530032,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-005,Fasilitas Kesehatan,Puskesmas Dampek,-8.3001341,120.5933656,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-006,Fasilitas Kesehatan,Puskesmas Watunggong,-8.529545,120.668104,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-007,Fasilitas Kesehatan,Puskesmas Tilir,-8.506486,120.678504,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-008,Fasilitas Kesehatan,Puskesmas Lempang Paji,-8.50172,120.82892,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-009,Fasilitas Kesehatan,"Puskesmas Colol",-8.528417,120.580413,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-010,Fasilitas Kesehatan,RSUD Borong,-8.750272236,120.6056679,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-011,Fasilitas Kesehatan,Puskesmas Ketang,-8.731007923,120.6988548,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-012,Fasilitas Kesehatan,"Puskesmas Kisol",-8.806292557,120.6631764,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-013,Fasilitas Kesehatan,Puskesmas Wukir,-8.582851,120.835222,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-014,Fasilitas Kesehatan,Puskesmas Elar,-8.524785982,120.7720777,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-015,Fasilitas Kesehatan,Puskesmas Wae Nenda/Pustu Golo Nimbung,-8.652468,120.657865,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-016,Fasilitas Kesehatan,Puskesmas Lalang,-8.731182,120.698827,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-017,Fasilitas Kesehatan,Puskesmas Manggarai Timur NN 1,-8.826036,120.807117,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-018,Fasilitas Kesehatan,Puskesmas Lempang Paji/Pustu Hajuwangi,-8.739728,120.538888,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-019,Fasilitas Kesehatan,Puskesmas Benteng Jawa,-8.722705,120.414291,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-020,Fasilitas Kesehatan,Puskesmas Bea Muring,-8.812451,120.425587,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-021,Fasilitas Kesehatan,Puskesmas Wae Lengga/Pustu Plus Komba,-8.501714,120.828921,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FKS-022,Fasilitas Kesehatan,Puskesmas Lempang Paji/Pustu Golo Lebo,-8.815811,120.668347,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPD-001,Pendidikan,"Ponpes Arrahimiyah Pota",-8.342191,120.763806,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPD-002,Pendidikan,Madrasah Aliyah Negeri Manggarai Timur,-8.349341,120.753206,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPD-003,Pendidikan,RA AL Hidayah Borong,-8.822367,120.613043,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPD-004,Pendidikan,"SMP Seminari Pius XII Kisol
+",-8.806,120.6629,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026 
+FPD-005,Pendidikan,SMAK St. Peregrinus Laziosi Watumingan,-8.6872,120.713,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPD-006,Pendidikan,SMAS SEMINARI PIUS XII KISOL,-8.8064,120.662,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-007,Pendidikan,MTSN 2 Manggarai Timur,-8.816611,120.610135,Rusak Sedang ,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPD-008,Pendidikan,KB Paud Pelita Jaya,-8.4832,120.612587,Rusak Berat,https://data.bnpb.go.id/gempantt2026
+FPD-009,Pendidikan,Kb paud cahaya baru,-8.3906,120.8357,Rusak Sedang ,https://data.bnpb.go.id/gempantt2026
+FPD-010,Pendidikan,PAUD ST YOSEPH WENGGUL,-8.6572,120.6825,Rusak Berat,https://data.bnpb.go.id/gempantt2026
+FPD-011,Pendidikan,Taman Kanak-Kanak Swasta Kasih Bunda,-8.8232,120.7966,Rusak Ringan,https://data.bnpb.go.id/gempantt2026
+FPD-012,Pendidikan,SD KATOLIK ST EDUARDUS-BORONG,-8.81281,120.6097,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-013,Pendidikan,SD INPRES WAE BUKA,-8.54,120.5389,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-014,Pendidikan,SDN WAE MAMBA,-8.4881,120.6924,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-015,Pendidikan,SDK BUNTAL,-8.54,120.7899,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-016,Pendidikan,SD INPRES KOTA NDORA,-8.8228,120.611,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-017,Pendidikan,SD INPRES GOLO TAWA,-8.4739,120.6999,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-018,Pendidikan,SD INPRES BEA NANGA,-8.39584,120.5258,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-019,Pendidikan,SD INPRES MBONG PAWO,-8.6901,120.6813,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-020,Pendidikan,SD INPRES GISING,-8.5944,120.8485,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-021,Pendidikan,SDN Wae Wulan,-8.4932,120.675,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-022,Pendidikan,SD INPRES LENGKO RANDANG,-8.3965,120.7926,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-023,Pendidikan,SD INPRES RATALAI,-8.6081,120.8371,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-024,Pendidikan,SDI PELUS ARA,-8.5919,120.5317,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-025,Pendidikan,SD INPRES TOANG,-8.487,120.8429,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-026,Pendidikan,SDK TEONG,-8.607,120.8034,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-027,Pendidikan,SD INPRES MAROBOLA,-8.4334,120.6814,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-028,Pendidikan,SDN NTUNGAL,-8.5194,120.5515,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-029,Pendidikan,SDN GOLO TEBOR,-8.5395,120.7529,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-030,Pendidikan,SD NEGERI LENANG,-8.4605,120.6341,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-031,Pendidikan,SD NEGERI LETE,-8.7379,120.7642,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-032,Pendidikan,SD INPRES BAWE,-8.3542,120.6553,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-033,Pendidikan,SD INPRES BEA MURING,-8.5246,120.578,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-034,Pendidikan,SD INPRES BENTENG SIPI,-8.564,120.6831,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-035,Pendidikan,SD INPRES LENGKO ELAR,-8.5232,120.7721,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-036,Pendidikan,SD INPRES MBAING TASIK,-8.5343,120.7597,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-037,Pendidikan,SD INPRES LENGKO TOE,-8.5786,120.7909,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-038,Pendidikan,SD INPRES TIWU LENANG,-8.5415,120.7209,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-039,Pendidikan,SDI WATU LING,-8.5399,120.7147,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-040,Pendidikan,SDK BELANG,-8.332,120.6974,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-041,Pendidikan,SDK LENGKO ARA,-8.532,120.7904,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-042,Pendidikan,SD INPRES COMPANG NGELES,-8.54686,120.7356,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-043,Pendidikan,SMP NEGERI 3 SAMBI RAMPAS,-8.4536,120.6682,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-044,Pendidikan,SMP NEGERI SATAP WATU LING,-8.5536,120.7169,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-045,Pendidikan,SMP NEGERI 9 BORONG,-8.65508,120.66,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-046,Pendidikan,SMPN 16 ELAR,-8.6137,120.7662,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-047,Pendidikan,SMPN SATAP WATU MUNDUNG,-8.6297,120.6807,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-048,Pendidikan,SMPN SATAP RECA,-8.54751,120.5947,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-049,Pendidikan,SMPN Satap Jongkoe,-8.3214,120.4847,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-050,Pendidikan,SMPN 13 POCO RANAKA,-8.5256,120.6027,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-051,Pendidikan,SMP Negeri 19 Borong,-8.7455,120.5907,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-052,Pendidikan,SMPN 14 Elar,-8.57083,120.8111,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-053,Pendidikan,SMPN 18 BORONG,-8.83685,120.6198,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-054,Pendidikan,SMPN 11 Kota Komba,-8.7792,120.6203,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-055,Pendidikan,SMPN 12 ELAR,-8.44634,120.822,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-056,Pendidikan,SMPN 9 Lamba Leda,-8.4374,120.6416,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-057,Pendidikan,SMP SATAP NEGERI RANTANG,-8.5141,120.6551,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-058,Pendidikan,KB Harapan Baru,-8.6137,120.7662,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-059,Pendidikan,SMAN 3 POCO RANAKA,-8.5442,120.6036,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-060,Pendidikan,SD Inpres Wae Kembek,-8.7618,120.7829,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-061,Pendidikan,SMAN 5 ELAR,-8.5113,120.8302,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-062,Pendidikan,SMKN 1 ELAR,-8.6879,120.8415,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-063,Pendidikan,SMAN 6 ELAR,-8.5461,120.735,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-064,Pendidikan,Taman Kanak-Kanak Swasta Gloria,-8.4558,120.6255,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-065,Pendidikan,Paud St Caterina Volpicelli,-8.75429,120.6185,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-066,Pendidikan,Paud Bunga Mawar,-8.4814,120.5485,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-067,Pendidikan,SMAN 3 LAMBA LEDA,-8.4523,120.5582,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-068,Pendidikan,SMKN 1 LAMBALEDA,-8.3006,120.5976,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-069,Pendidikan,SMAN 6 Kota Komba,-8.8124,120.6655,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-070,Pendidikan,SMAN 5 Kota Komba,-8.7299,120.6942,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-071,Pendidikan,SMAN 7 Poco Ranaka,-8.5233,120.6402,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-072,Pendidikan,SMAN 2 SAMBI RAMPAS,-8.3647,120.8494,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-073,Pendidikan,SDK WESANG KEC. POCO RANAKA,-8.5856,120.5188,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-074,Pendidikan,SD INPRES WATU MESE,-8.7215,120.619,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-075,Pendidikan,SDI SAMBIKOE,-8.8102,120.8038,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-076,Pendidikan,SMP NEGERI 4 KOTA KOMBA,-8.7598,120.7871,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-077,Pendidikan,SD INPRES GOLO UTUR,-8.3704,120.5978,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-078,Pendidikan,SDN Ina Hasa,-8.43412,120.5677,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-079,Pendidikan,MAN MANGGARAI TIMUR,-7.9653,120.8186,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-080,Pendidikan,SD INPRES REWUNG,-8.5553,120.5655,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-081,Pendidikan,SMP NEGERI 1 BORONG,-8.8114,120.6099,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-082,Pendidikan,SDI MARO,-8.74943,120.6434,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-083,Pendidikan,Paud kasih bunda,-8.3155,120.5167,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-084,Pendidikan,SMAN 1 Elar,-8.5228,120.7734,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-085,Pendidikan,SMP Swasta Abdurrahman Wahid Suko Tunggal Ronting,-8.299,120.5823,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-086,Pendidikan,SMP KATOLIK ST YOSEF LAWIR,-8.55378,120.6178,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-087,Pendidikan,SDK MANO 2 KEC. POCO RANAKA,-8.60541,120.5395,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-088,Pendidikan,SDK PANDANG,-8.54511,120.6051,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-089,Pendidikan,PAUD WAE CIU,-8.3012,120.5965,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-090,Pendidikan,SDI MARAS,-8.6656,120.5602,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-091,Pendidikan,SDK NECAK,-8.4622,120.5818,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-092,Pendidikan,SMP NEGERI SATAP GALONG,-8.669,120.7569,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-093,Pendidikan,SMP NEGERI SATAP MUKU JAWA,-8.75959,120.5576,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-094,Pendidikan,SD INPRES RENTUNG BENTENG RIWU,-8.644,120.6616,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-095,Pendidikan,SMP Negeri 10 Poco Ranaka,-8.57315,120.6547,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-096,Pendidikan,SMA NEGERI 10 BORONG,-8.7092,120.6656,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-097,Pendidikan,SMP NEGERI SATAP RAMA,-8.6989,120.5451,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-098,Pendidikan,SDI NUNANG,-8.4522,120.5694,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-099,Pendidikan,SD INPRES WIRUNG,-8.6553,120.8884,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-100,Pendidikan,SDN RANA WOE,-8.5256,120.6027,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-101,Pendidikan,SMP Negeri Satu Atap Wae Nunung,-8.5937,120.6446,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-102,Pendidikan,SDK Nanga Rema,-8.3884,120.6849,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-103,Pendidikan,SD INPRES ROKAT PARANG,-8.7541,120.6343,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-104,Pendidikan,SDK NUNUK,-8.3453,120.6254,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-105,Pendidikan,PAUD MENI JAYA,-8.4472,120.5506,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-106,Pendidikan,SDK Pesi,-8.5089,120.5526,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-107,Pendidikan,SDN BANTUK,-8.7904,120.5587,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-108,Pendidikan,SMP NEGERI SATAP LENGKO TEGOL,-8.45,120.5979,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-109,Pendidikan,SMP NEGERI 8 KOTA KOMBA,-8.8337,120.7164,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-110,Pendidikan,TKK Negeri Rejo,-8.5753,120.5817,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-111,Pendidikan,SMK CINTA DAMAI,-8.78597,120.5802,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-112,Pendidikan,SD INPRES WAE RUEK,-8.4062,120.5543,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-113,Pendidikan,SMP NEGERI 11 BORONG,-8.7794,120.6224,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-114,Pendidikan,SD Inpres Lawir,-8.55377,120.6184,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-115,Pendidikan,KB VERONIKA,-8.3012,120.5965,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-116,Pendidikan,SMPN 16 BORONG,-8.69169,120.5306,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-117,Pendidikan,SD KATOLIK GOLO MONGKOK,-8.6794,120.5657,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-118,Pendidikan,Paud Fajar,-8.42094,120.6974,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-119,Pendidikan,SD INPRES LENGKO MUNDA,-8.7173,120.7723,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-120,Pendidikan,SDK Comu,-8.7397,120.5382,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-121,Pendidikan,SDN LENGKO TANAH,-8.40005,120.6916,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-122,Pendidikan,SDI LIANG DALO,-8.3413,120.6337,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-123,Pendidikan,Taman Kanak-kanak Negeri Mano,-8.5989,120.5395,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-124,Pendidikan,SMPN 8 LAMBA LEDA,-8.3155,120.5371,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-125,Pendidikan,SD Inpres Taga Laga Buru,-8.6691,120.8277,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-126,Pendidikan,PAUD KASIH IBU,-8.81041,120.6104,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-127,Pendidikan,SMP Negeri 11 Lamba Leda,-8.34316,120.6049,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-128,Pendidikan,SD INPRES SOPANG RAJONG,-8.68713,120.8426,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-129,Pendidikan,SMP Negeri 2 Lamba Leda,-8.3666,120.534,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-130,Pendidikan,SMP NEGERI 1 LAMBA LEDA,-8.3057,120.5987,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-131,Pendidikan,SMP NEGERI 10 BORONG,-8.7092,120.6665,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-132,Pendidikan,SDK Satar Teu,-8.3316,120.5059,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-133,Pendidikan,SMP NEGERI SATAP LENGKO MUNDA,-8.7708,120.7701,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-134,Pendidikan,SMP Negeri 1 Rana Mese,-8.70124,120.5579,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-135,Pendidikan,SD Inpres Maki,-8.299,120.5823,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-136,Pendidikan,SMP NEGERI 12 BORONG,-8.6866,120.5652,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-137,Pendidikan,Sdk buti,-8.35475,120.6052,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-138,Pendidikan,SD INPRES WAE PACI,-8.471,120.6964,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-139,Pendidikan,SD KATOLIK RANALOBA,-8.80425,120.6117,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-140,Pendidikan,SMKN 2 ELAR,-8.5245,120.833,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-141,Pendidikan,SD INPRES POTA,-8.339,120.7617,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-142,Pendidikan,SDI LENANG NEROS,-8.70761,120.6897,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-143,Pendidikan,SMP NEGERI 3 KOTA KOMBA,-8.6597,120.7105,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-144,Pendidikan,SDK TILIR 2,-8.6608,120.6179,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-145,Pendidikan,SMP Negeri 5 Lamba Leda,-8.4803,120.5565,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-146,Pendidikan,SMP NEGERI 1 POCO RANAKA,-8.6096,120.5479,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-147,Pendidikan,PAUD Lando Permai,-8.35534,120.6038,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-148,Pendidikan,SD INPRES KEMBANG LALA,-8.4691,120.6385,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-149,Pendidikan,SMP NEGERI SATAP LENTO,-8.5676,120.5746,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-150,Pendidikan,SDN BANGKA WERU,-8.5783,120.5445,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-151,Pendidikan,SD INPRES NONGGU,-8.69,120.7526,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-152,Pendidikan,SMAN 5 BORONG,-8.6897,120.676,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-153,Pendidikan,SDN MONCOK,-8.5542,120.5207,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-154,Pendidikan,SMP NEGERI 11 ELAR,-8.5946,120.848,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-155,Pendidikan,SDI ROKAT,-8.7541,120.6343,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-156,Pendidikan,SDN SELEK,-8.48153,120.813,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-157,Pendidikan,SMP NEGERI 6 LAMBA LEDA,-8.495,120.617,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-158,Pendidikan,SDK WANO,-8.7073,120.6937,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-159,Pendidikan,SMA Negeri Plus Kopi Colol,-8.597,120.6336,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-160,Pendidikan,SMP negeri 7 Borong,-8.64407,120.5858,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-161,Pendidikan,SDI RECA,-8.54499,120.5964,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-162,Pendidikan,SDK NTAUR,-8.69165,120.5309,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-163,Pendidikan,SMAN 1 LAMBA LEDA,-8.4306,120.6181,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-164,Pendidikan,SDK PALENG,-8.4658,120.641,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-165,Pendidikan,SDk Papo,-8.7045,120.5379,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-166,Pendidikan,SDN Pejek,-8.69902,120.7027,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-167,Pendidikan,SDN WATU SADAR,-8.6471,120.6712,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-168,Pendidikan,SMAN 1 SAMBI RAMPAS,-8.56,120.6412,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-169,Pendidikan,SMAN 4 LAMBA LEDA,-8.3279,120.5952,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-170,Pendidikan,SMK NEGERI 3 ELAR,-8.5248,120.7309,TIDAK ADA KERUSAKAN,https://data.bnpb.go.id/gempantt2026
+FPD-171,Pendidikan,SD Inpres Wae Mama,-8.6132,120.8188,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-172,Pendidikan,SDK BEBONG,-8.64713,120.862,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-173,Pendidikan,SDK COLOL 2,-8.57303,120.6288,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-174,Pendidikan,TKKN PEPIL,-8.5765,120.8384,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-175,Pendidikan,SMPN SATAP GOLO NDERU,-8.4628,120.6067,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-176,Pendidikan,SDK Bajar,-8.56583,120.5403,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-177,Pendidikan,SDK LANGKAS,-8.4814,120.5433,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-178,Pendidikan,Smpn Satap Mbaing Tasik,-8.5507,120.75,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-179,Pendidikan,TKK NEGERI DUJUK,-8.58037,120.8056,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-180,Pendidikan,SDN REWENG,-8.44148,120.7112,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-181,Pendidikan,SD KATOLIK BUGIS 1,-8.8159,120.6188,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-182,Pendidikan,SD INPRES KEJEK,-8.6155,120.7736,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-183,Pendidikan,SMPN SATAP URUNG,-8.4539,120.6183,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-184,Pendidikan,SDN Tetes Tanah,-8.3493,120.7438,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-185,Pendidikan,SDK NGKIONG,-8.5729,120.6546,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-186,Pendidikan,SMP NEGERI 4 LAMBA LEDA,-8.3814,120.6067,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-187,Pendidikan,PAUD KELI DAMAI,-8.35534,120.6038,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-188,Pendidikan,SD KATOLIK LENGKO ELAR,-8.52663,120.7692,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-189,Pendidikan,SD INPRES NDANGI,-8.6443,120.8772,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-190,Pendidikan,SD KATOLIK WAE RANA II,-8.7841,120.7163,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-191,Pendidikan,SD INPRES LEKOLUI,-8.7781,120.6688,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-192,Pendidikan,SD Inpres Mukujawa,-8.75985,120.5569,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-193,Pendidikan,Paud Andreano,-8.67572,120.6507,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-194,Pendidikan,SMP NEGERI 14 BORONG,-8.6603,120.6405,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-195,Pendidikan,SDN POCONG,-8.4939,120.5605,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-196,Pendidikan,Paud Kasih Anak,-8.70792,120.5639,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-197,Pendidikan,SMPN SATAP BAWE,-8.3544,120.6553,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-198,Pendidikan,TK NEGERI KISOL,-8.80664,120.6631,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-199,Pendidikan,SD INPRES LAME KEC. POCO RANAKA,-8.6055,120.5341,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-200,Pendidikan,SDI NGGOLA,-8.5142,120.6144,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-201,Pendidikan,SMP NEGERI 10 ELAR,-8.3509,120.6822,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-202,Pendidikan,SDN Maghi Leko,-8.824,120.7985,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-203,Pendidikan,SMP Negeri Satap Benteng Sipi,-8.5361,120.6848,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-204,Pendidikan,SDN Woko Ledu,-8.4637,120.6564,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-205,Pendidikan,SD INPRES RUJUNG,-8.399,120.5365,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-206,Pendidikan,KB Watu Paci,-8.4955,120.5694,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-207,Pendidikan,SDK Benteng Jawa,-8.4445,120.5928,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-208,Pendidikan,SMP NEGERI SATAP NCEANG,-8.64722,120.6307,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-209,Pendidikan,SD INPRES WAE DARA,-8.5038,120.6369,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-210,Pendidikan,SMKN 1 Kota Komba,-8.7981,120.8066,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-211,Pendidikan,SMP ST PAULUS BENTENG JAWA,-8.4586,120.5726,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-212,Pendidikan,SMP Negeri 5 Sambi Rampas,-8.5506,120.6779,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-213,Pendidikan,SMP SATAP NEGERI MONCOK,-8.5542,120.5208,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-214,Pendidikan,SMP Negeri Satu Atap Nonggu,-8.6899,120.753,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-215,Pendidikan,SD Inpres Lewurla,-8.56622,120.8548,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-216,Pendidikan,SDK Mombok,-8.5248,120.7309,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-217,Pendidikan,TK NEGERI RANA MBELING,-8.6597,120.7117,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-218,Pendidikan,SD INPRES WAE REWENG,-8.4656,120.6433,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-219,Pendidikan,KB PERMATA IBU,-8.72132,120.619,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-220,Pendidikan,SMP NEGERI SATAP GOLO POPA,-8.422,120.6264,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-221,Pendidikan,SD INPRES NGUSU,-8.7145,120.6418,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-222,Pendidikan,SMPN SATU ATAP TAGALAGA BURU,-8.6564,120.7833,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-223,Pendidikan,SMP NEGERI SATAP GOLOUTUR,-8.4378,120.5884,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-224,Pendidikan,SMPN SATU ATAP MAKI,-8.306,120.5909,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-225,Pendidikan,SD Inpres Rentung Golo Rutuk,-8.661,120.5753,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-226,Pendidikan,SDK WAE SEPANG,-8.8016,120.7593,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-227,Pendidikan,SDI SATAR MATA,-8.6721,120.7888,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-228,Pendidikan,SMP NEGERI 5 KOTA KOMBA,-8.731,120.6977,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-229,Pendidikan,SMP NEGERI SATU ATAP RONDO WOING,-8.69199,120.5174,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-230,Pendidikan,SD INPRES BANGKA JARI,-8.3963,120.6667,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-231,Pendidikan,SD INPRES TOK,-8.6405,120.6415,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-232,Pendidikan,SDN Mengge,-8.3697,120.5709,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-233,Pendidikan,SDI DERU,-8.4826,120.5485,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-234,Pendidikan,SD INPRES RATEMOMANG,-8.7782,120.7086,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-235,Pendidikan,SD NEGERI WELA PANDANG,-8.5765,120.8038,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-236,Pendidikan,SD INPRES BEALAING,-8.6087,120.5507,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-237,Pendidikan,KB Golo Rentung,-8.3927,120.5978,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-238,Pendidikan,SD INPRES PEOT,-8.77951,120.6221,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-239,Pendidikan,TKK SWASTA SANTA ELISABETH,-8.5237,120.5817,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-240,Pendidikan,SMP NEGERI 5 ELAR,-8.5287,120.7313,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-241,Pendidikan,SMP NEGERI 4 ELAR,-8.4845,120.8081,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-242,Pendidikan,SMP NEGERI 2 KOTA KOMBA,-8.7493,120.7136,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-243,Pendidikan,SD INPRES METUK,-8.723,120.6888,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-244,Pendidikan,SDK KAI,-8.4604,120.8208,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-245,Pendidikan,SD INPRES WAE WARU,-8.3792,120.6055,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-246,Pendidikan,SD Inpres Golo Popa,-8.4832,120.6092,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-247,Pendidikan,PAUD TUNAS HARAPAN,-8.5675,120.5745,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-248,Pendidikan,SMP TIARA NUSA,-8.79688,120.5864,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-249,Pendidikan,SD INPRES JONGKOE,-8.3228,120.4837,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-250,Pendidikan,SDN Wae Kikong,-8.73778,120.7642,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-251,Pendidikan,SMP NEGERI 8 BORONG,-8.7888,120.5911,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-252,Pendidikan,SDN Kate,-8.58705,120.6282,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-253,Pendidikan,SDK WATU WERI,-8.6624,120.7117,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-254,Pendidikan,SD INPRES NGGARI KEC. POCO RANAKA,-8.58763,120.5777,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-255,Pendidikan,SDK WELENG,-8.3515,120.5486,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-256,Pendidikan,SDK Mbata,-8.6825,120.7238,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-257,Pendidikan,SMP Negeri 3 Lamba Leda,-8.4252,120.5911,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-258,Pendidikan,SMP KATOLIK TERATAI POTA,-8.3483,120.7547,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-259,Pendidikan,SDI Kigit,-8.5281,120.8447,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-260,Pendidikan,SD INPRES DANGKA PARA,-8.5517,120.6237,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-261,Pendidikan,SDK Lawir,-8.558,120.6184,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-262,Pendidikan,SM AGAMA KATOLIK SANTO PEREGRINUS LAZIOSI,-8.6872,120.713,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-263,Pendidikan,SD Inpres Biting Kec. Poco Ranaka,-8.5931,120.6253,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-264,Pendidikan,TK Negeri Dampek,-8.3012,120.593,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-265,Pendidikan,SD NEGERI HERET,-8.3374,120.6587,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-266,Pendidikan,SMAN 4 ELAR,-8.6223,120.8238,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-267,Pendidikan,SDI WATU LANUR,-8.48748,120.5886,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-268,Pendidikan,SMP NEGERI 1 KOTA KOMBA,-8.8224,120.7956,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-269,Pendidikan,SMP NEGERI 3 ELAR,-8.5414,120.831,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-270,Pendidikan,SMAN 6 POCO RANAKA,-8.54053,120.5642,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-271,Pendidikan,SDK Wae Kara,-8.3747,120.6971,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-272,Pendidikan,SMAN 1 KOTA KOMBA,-8.8261,120.807,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-273,Pendidikan,TK NEGERI POTA,-8.3471,120.7587,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-274,Pendidikan,SMAN 7 KOTA KOMBA,-8.7989,120.7822,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-275,Pendidikan,SMP NEGERI 8 ELAR,-8.3722,120.9115,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-276,Pendidikan,SD INPRES NEMPONG,-8.3686,120.4996,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-277,Pendidikan,SDI LENGKO DUN,-8.3467,120.7072,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-278,Pendidikan,SD Inpres Golo Nderu,-8.5385,120.6197,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-279,Pendidikan,SMAN 2 Lamba Leda,-8.3689,120.5327,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-280,Pendidikan,SDK Meni,-8.4425,120.5512,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-281,Pendidikan,SMPN Satap Kembo,-8.3474,120.7609,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-282,Pendidikan,SD INPRES BEA RANA,-8.4339,120.5653,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-283,Pendidikan,SDK KOIT,-8.6976,120.8121,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-284,Pendidikan,SMP NEGERI 2 POCO RANAKA,-8.5237,120.58,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-285,Pendidikan,SMPN Satap Rewung,-8.56983,120.6076,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-286,Pendidikan,SMPN SATAP NEMPONG,-8.36865,120.4996,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-287,Pendidikan,KB St. Maria Euprhasia,-8.7672,120.594,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-288,Pendidikan,SDK WAE NENDA,-8.382,120.6499,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-289,Pendidikan,SDK Dampek,-8.2971,120.5965,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-290,Pendidikan,SDK PINIS,-8.65284,120.5915,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-291,Pendidikan,KB kembang indah,-8.58763,120.5777,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-292,Pendidikan,SD INPRES LEKE,-8.8076,120.679,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-293,Pendidikan,SD NEGERI URUNG,-8.5442,120.6398,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-294,Pendidikan,SD NEGERI WEJANG NENDONG,-8.54547,120.5965,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-295,Pendidikan,SMP Negeri Satap Biting,-8.5933,120.6258,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-296,Pendidikan,SDK WAE PALO,-8.5609,120.6381,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-297,Pendidikan,SMAN 7 ELAR,-8.3906,120.8815,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-298,Pendidikan,SDN REBA RANA,-8.5705,120.7273,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-299,Pendidikan,SDN SATAR PIRING,-8.5233,120.7228,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-300,Pendidikan,SD NEGERI WATU MUNDUNG,-8.6514,120.6883,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-301,Pendidikan,SDI WATU RAJONG,-8.6811,120.7656,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-302,Pendidikan,SDI Cumbi,-8.5438,120.6875,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-303,Pendidikan,SMP GISING SUBUR,-8.5813,120.8411,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-304,Pendidikan,SMAN 4 SAMBI RAMPAS,-8.5656,120.7222,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-305,Pendidikan,SDN Watu Deru,-8.6795,120.6991,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-306,Pendidikan,SMP Negeri 1 Elar,-8.5276,120.7678,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-307,Pendidikan,SEKOLAH MENENGAH KEJURUAN (SMK) NEGERI 1 POCO RANAKA,-8.5989,120.5339,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-308,Pendidikan,SDK TILIR I,-8.65571,120.6603,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-309,Pendidikan,SD KATOLIK WATU ATA,-8.6991,120.688,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-310,Pendidikan,SMAN 2 ELAR,-8.5455,120.8505,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-311,Pendidikan,SMAN 4 BORONG,-8.8251,120.6193,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-312,Pendidikan,SMPN 7 POCO RANAKA,-8.57704,120.5814,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-313,Pendidikan,SD INPRES MENI LONTONG,-8.5121,120.6947,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-314,Pendidikan,SMPN 13 Elar,-8.4969,120.7375,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-315,Pendidikan,SDK WAE TUA,-8.3202,120.6325,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-316,Pendidikan,SMPN SATAP MENI LONTONG,-8.3793,120.8834,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-317,Pendidikan,SDK MENGGOL,-8.5221,120.5662,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-318,Pendidikan,SMAN 3 Borong,-8.7891,120.5944,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-319,Pendidikan,SMP NEGERI SATAP NANGA LANANG,-8.8094,120.5388,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-320,Pendidikan,SMPN 12 KOTA KOMBA,-8.8112,120.6622,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-321,Pendidikan,SDI WAE WOLE,-8.8317,120.7899,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-322,Pendidikan,SMPN 10 LAMBA LEDA,-8.4519,120.55,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-323,Pendidikan,SDN NANGA WARU,-8.6407,120.8559,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-324,Pendidikan,SD KATOLIK WONGKO,-8.5517,120.675,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-325,Pendidikan,SMKN 1 BORONG,-8.77553,120.6213,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-326,Pendidikan,SDI Nangarawa,-8.8514,120.6979,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-327,Pendidikan,SMK ST. BARTHOLOMEUS,-8.4547,120.5721,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-328,Pendidikan,SDK MENGE,-8.5569,120.5686,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-329,Pendidikan,PAUD BINTANG KECIL,-8.56952,120.8042,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-330,Pendidikan,SD Inpres Wae Nunung,-8.5944,120.6442,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-331,Pendidikan,PAUD WAE MBULU INDAH,-8.34301,120.5752,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-332,Pendidikan,SDI DUJUK,-8.5899,120.8078,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-333,Pendidikan,SDI LIDI,-8.7671,120.5122,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-334,Pendidikan,SDK WARAT,-8.7448,120.6263,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-335,Pendidikan,SDN BEA WELU,-8.57498,120.65,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-336,Pendidikan,SMP NEGERI 15 BORONG,-8.74254,120.6543,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-337,Pendidikan,SMP Katolik St Yosef kisol,-8.81,120.6639,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-338,Pendidikan,SDK RENDE,-8.7755,120.6771,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-339,Pendidikan,SMP NEGERI 11 POCO RANAKA,-8.561,120.637,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-340,Pendidikan,SMP NEGERI 6 BORONG,-8.7911,120.5787,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-341,Pendidikan,SMP Pancasila Mukun,-8.657,120.6946,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-342,Pendidikan,SMPN SATU ATAP MUNDE,-8.7942,120.738,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-343,Pendidikan,SMP Negeri 8 Poco Ranaka,-8.5954,120.562,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-344,Pendidikan,SDK NDAWANG,-8.5323,120.6664,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-345,Pendidikan,SDK MILOS,-8.3107,120.5897,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-346,Pendidikan,PAUD CAHAYA PANDANG,-8.54961,120.6225,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-347,Pendidikan,SD N Lengko Munting,-8.4537,120.887,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-348,Pendidikan,SD Inpres Wae ratun,-8.5039,120.6734,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-349,Pendidikan,SDK Wae Rambung,-8.3678,120.5767,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-350,Pendidikan,TK NEGERI KOTA NDORA,-8.74095,120.6272,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-351,Pendidikan,Paud bangkit maju,-8.79264,120.7301,RUSAK RINGAN,https://data.bnpb.go.id/gempantt2026
+FPD-352,Pendidikan,Tkk St Yosep Mukun,-8.6351,120.6624,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPD-353,Pendidikan,SDI BITU,-8.3611,120.6224,RUSAK BERAT,https://data.bnpb.go.id/gempantt2026
+FPD-354,Pendidikan,SDN NGALAS,-8.67668,120.6201,RUSAK SEDANG,https://data.bnpb.go.id/gempantt2026
+FPI-001,Rumah ibadah,"Gereja paroki Reo",-8.312142,120.491599,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-002,Rumah ibadah,"Masjid Al-Istiqomah Ronting",-8.296618,120.57052,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-003,Rumah ibadah,"Gereja Paroki St. Petrus dan Paulus - Dampek",-8.298398,120.595065,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-004,Rumah ibadah,"Gereja Stasi Sambi Mese, Paroki Hati Kudus Yesus Pota",-8.355576,120.661785,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-005,Rumah ibadah,"Gereja Stasi Mbaru Jawa, Paroki Hati Kudus Yesus Pota",-8.347945,120.728148,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-006,Rumah ibadah,"Gereja GpdI Gloria di Pota",-8.351907,120.751588,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-007,Rumah ibadah,Masjid Darul Arkam Telage,-8.349539,120.75238,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-008,Rumah ibadah,Gereja Paroki Hati Maha Kudus Tuhan Yesus Pota,-8.348142,120.75775,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-009,Rumah ibadah,Masjid Nurul Yaqin Kampung Mberu,-8.34691,120.761103,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-010,Rumah ibadah,Masjid Arrahimiyah Pota,-8.342191,120.763806,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-011,Rumah ibadah,Masjid Jami Nurul Huda Biting,-8.367312,120.76659,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-012,Rumah ibadah,"Masjid Al-Amin Tompong",-8.359129,120.852018,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-013,Rumah ibadah,"Masjid Wae Kool",-8.440874,120.71236,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-014,Rumah ibadah,"Gereja Stasi Toang, Paroki St. Clemens Hofbauer Lempang Paji",-8.494955,120.833076,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-015,Rumah ibadah,Gereja Paroki St. Clemens Hofbauer Lempang Paji,-8.522691,120.826259,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-016,Rumah ibadah,"Gereja Paroki St. Yohanes Pemandi, Lengko Elar",-8.526607,120.770041,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-017,Rumah ibadah,Gereja Paroki St. Theresia Lengko Ajang,-8.507102,120.679712,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-018,Rumah ibadah,"Gereja Paroki St. Eduardus, Watunggong",-8.533229,120.668937,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-019,Rumah ibadah,"Gereja Paroki Santa Maria Penolong Abadi, Lawir",-8.553094,120.617477,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-020,Rumah ibadah,"Gereja Stasi Watu Paci, Paroki St. Petrus Tanggar",-8.545319,120.554421,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-021,Rumah ibadah,"Gereja Stasi Golo Ndolo, Paroki Mano",-8.579211,120.556975,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-022,Rumah ibadah,Gereja Stasi Bealaing Paroki St. Paulus Mano,-8.590773,120.542617,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-023,Rumah ibadah,"Kapela Stasi Lewe, Paroki Mano",-8.603527,120.562991,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-024,Rumah ibadah,"Gereja Stasi Carep, Paroki St. Mikael Kumba",-8.61055,120.476524,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-025,Rumah ibadah,"Gereja Paroki Sta. Maria Assumpta Sita",-8.7007,120.558354,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-026,Rumah ibadah,"Kapela Golo Nderu, Paroki Lawir",-8.725862,120.593016,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-027,Rumah ibadah,"Gereja Stasi Ketang, Paroki St. Agustinus Mok",-8.740247,120.694663,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-028,Rumah ibadah,Kapela Seminari Pius XII Kisol,-8.80657,120.663241,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-029,Rumah ibadah,Gereja Paroki St. Yosef - Kisol,-8.808937,120.662498,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-030,Rumah ibadah,Gereja St. Gregorius Borong,-8.811815,120.610887,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-031,Rumah ibadah,Gereja lama GMIT Ebenhaezer Borong,-8.814254,120.608722,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
+FPI-032,Rumah ibadah,Masjid Baburrahman Waelengga,-8.829251,120.801478,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
