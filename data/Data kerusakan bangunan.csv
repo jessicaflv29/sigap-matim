@@ -1,67 +1,0 @@
-ID_OBJ,Jenis_bangunan,Nama_bangunan,X,Y,Kategori_kerusakan,Sumber
-BG-001,Bangunan Gedung,Gedung Mal Pelayanan Publik,-8.805877,120.6111,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-BG-002,Bangunan Gedung,Kantor DPRD Manggarai Timur,-8.754619,120.60825,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-BG-003,Bangunan Gedung,Kantor Bupati,-8.749485,120.60862,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-BG-004,Bangunan Gedung,Pasar Peta,-8.344833,120.75718,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-001,Fasilitas Kesehatan,Puskesmas Lempang Paji/Pustu Mara Bola,-8.300134,120.593366,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-002,Fasilitas Kesehatan,Puskesmas Lengko Ajang,-8.35447,120.656308,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-003,Fasilitas Kesehatan,Puskesmas Wae Nenda,-8.348088,120.758263,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-004,Fasilitas Kesehatan,RSP Watunggong,-8.367339,120.530032,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-005,Fasilitas Kesehatan,Puskesmas Dampek,-8.462972,120.571709,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-006,Fasilitas Kesehatan,Puskesmas Watunggong,-8.452929,120.620197,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-007,Fasilitas Kesehatan,Puskesmas Tilir,-8.506486,120.678504,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-008,Fasilitas Kesehatan,Puskesmas Lempang Paji,-8.530353,120.667892,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-009,Fasilitas Kesehatan,"Puskesmas Colol",-8.528417,120.580413,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-010,Fasilitas Kesehatan,RSUD Borong,-8.540623,120.565718,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-011,Fasilitas Kesehatan,Puskesmas Ketang,-8.524819,120.772081,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-012,Fasilitas Kesehatan,"Puskesmas Kisol",-8.546722,120.763284,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-013,Fasilitas Kesehatan,Rumah Dinas Dampek,-8.582851,120.835222,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-014,Fasilitas Kesehatan,Puskesmas Elar,-8.604613,120.637247,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-015,Fasilitas Kesehatan,Puskesmas Wae Nenda/Pustu Golo Nimbung,-8.652468,120.657865,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-016,Fasilitas Kesehatan,Puskesmas Lalang,-8.731182,120.698827,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-017,Fasilitas Kesehatan,Puskesmas Manggarai Timur NN 1,-8.826036,120.807117,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-018,Fasilitas Kesehatan,Puskesmas Lempang Paji/Pustu Hajuwangi,-8.739728,120.538888,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-019,Fasilitas Kesehatan,Puskesmas Benteng Jawa,-8.722705,120.414291,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-020,Fasilitas Kesehatan,Puskesmas Bea Muring,-8.812451,120.425587,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-021,Fasilitas Kesehatan,Puskesmas Wae Lengga/Pustu Plus Komba,-8.501714,120.828921,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FKS-022,Fasilitas Kesehatan,Puskesmas Lempang Paji/Pustu Golo Lebo,-8.815811,120.668347,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-001,Pendidikan,"Ponpes Arrahimiyah Pota",-8.342191,120.763806,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-002,Pendidikan,Madrasah Aliyah Negeri Manggarai Timur,-8.349341,120.753206,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-003,Pendidikan,RA AL Hidayah Borong,-8.822367,120.613043,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-004,Pendidikan,"SMP Seminari Pius XII Kisol",-8.806,120.6629,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-005,Pendidikan,SMAK St. Peregrinus Laziosi Watumingan,-8.6872,120.713,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-006,Pendidikan,SMAS SEMINARI PIUS XII KISOL,-8.8064,120.662,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPD-007,Pendidikan,MTSN 2 Manggarai Timur,-8.816611,120.610135,Rusak Sedang ,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-001,Rumah ibadah,"Gereja paroki Reo",-8.312142,120.491599,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-002,Rumah ibadah,"Masjid Al-Istiqomah Ronting",-8.296618,120.57052,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-003,Rumah ibadah,"Gereja Paroki St. Petrus dan Paulus - Dampek",-8.298398,120.595065,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-004,Rumah ibadah,"Gereja Stasi Sambi Mese, Paroki Hati Kudus Yesus Pota",-8.355576,120.661785,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-005,Rumah ibadah,"Gereja Stasi Mbaru Jawa, Paroki Hati Kudus Yesus Pota",-8.347945,120.728148,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-006,Rumah ibadah,"Gereja GpdI Gloria di Pota",-8.351907,120.751588,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-007,Rumah ibadah,Masjid Darul Arkam Telage,-8.349539,120.75238,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-008,Rumah ibadah,Gereja Paroki Hati Maha Kudus Tuhan Yesus Pota,-8.348142,120.75775,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-009,Rumah ibadah,Masjid Nurul Yaqin Kampung Mberu,-8.34691,120.761103,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-010,Rumah ibadah,Masjid Arrahimiyah Pota,-8.342191,120.763806,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-011,Rumah ibadah,Masjid Jami Nurul Huda Biting,-8.367312,120.76659,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-012,Rumah ibadah,"Masjid Al-Amin Tompong",-8.359129,120.852018,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-013,Rumah ibadah,"Masjid Wae Kool",-8.440874,120.71236,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-014,Rumah ibadah,"Gereja Stasi Toang, Paroki St. Clemens Hofbauer Lempang Paji",-8.494955,120.833076,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-015,Rumah ibadah,Gereja Paroki St. Clemens Hofbauer Lempang Paji,-8.522691,120.826259,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-016,Rumah ibadah,"Gereja Paroki St. Yohanes Pemandi, Lengko Elar",-8.526607,120.770041,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-017,Rumah ibadah,Gereja Paroki St. Theresia Lengko Ajang,-8.507102,120.679712,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-018,Rumah ibadah,"Gereja Paroki St. Eduardus, Watunggong",-8.533229,120.668937,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-019,Rumah ibadah,"Gereja Paroki Santa Maria Penolong Abadi, Lawir",-8.553094,120.617477,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-020,Rumah ibadah,"Gereja Stasi Watu Paci, Paroki St. Petrus Tanggar",-8.545319,120.554421,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-021,Rumah ibadah,"Gereja Stasi Golo Ndolo, Paroki Mano",-8.579211,120.556975,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-022,Rumah ibadah,Gereja Stasi Bealaing Paroki St. Paulus Mano,-8.590773,120.542617,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-023,Rumah ibadah,"Kapela Stasi Lewe, Paroki Mano",-8.603527,120.562991,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-024,Rumah ibadah,"Gereja Stasi Carep, Paroki St. Mikael Kumba",-8.61055,120.476524,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-025,Rumah ibadah,"Gereja Paroki Sta. Maria Assumpta Sita",-8.7007,120.558354,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-026,Rumah ibadah,"Kapela Golo Nderu, Paroki Lawir",-8.725862,120.593016,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-027,Rumah ibadah,"Gereja Stasi Ketang, Paroki St. Agustinus Mok",-8.740247,120.694663,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-028,Rumah ibadah,Kapela Seminari Pius XII Kisol,-8.80657,120.663241,Belum diketahui,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-029,Rumah ibadah,Gereja Paroki St. Yosef - Kisol,-8.808937,120.662498,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-030,Rumah ibadah,Gereja St. Gregorius Borong,-8.811815,120.610887,Rusak berat,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-031,Rumah ibadah,Gereja lama GMIT Ebenhaezer Borong,-8.814254,120.608722,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-032,Rumah ibadah,Masjid Baburrahman Waelengga,-8.829251,120.801478,Rusak ringan,SIGI PU – Sebaran Infrastruktur Terdampak NTT
-FPI-033,Rumah ibadah,Gereja GMIT Emanuel,-8.827755,120.809972,Rusak sedang,SIGI PU – Sebaran Infrastruktur Terdampak NTT
