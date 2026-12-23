@@ -1,17 +1,17 @@
 {
  "contoh": false,
- "diperbarui": "2026-12-23T13:45:55+00:00",
+ "diperbarui": "2026-12-23T22:55:19+00:00",
  "catatan": "URL tile Earth Engine berlaku terbatas; file ini diperbarui berkala oleh GitHub Actions.",
  "pasangan": [
   {
    "id": "s2_rgb",
    "nama": "Sentinel-2 warna asli",
    "sebelum": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/d6056dfc85e8c0f7b198c5de2fbd38ff-4ca9026c33352cf3c8ae8dba7604e5e8/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/ae0f21d64f2a213191e6f6e7e1e108b8-3868c6bd2c2aa70c5f91ae8b8d55d75a/tiles/{z}/{x}/{y}",
     "label": "Sebelum: median Mei – 14 Agu 2026"
    },
    "sesudah": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/fc0d6f4b19376f34a735e9d28eccd89b-1a8f6be23304a59fc3025e8f4843c0ff/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/cee357dbe2842d0a54e03a01696f45d7-20bcd7e2059b1ad95ec57c395926814f/tiles/{z}/{x}/{y}",
     "label": "Sesudah: median 16 Agu 2026 – 23 Dec 2026"
    }
   },
@@ -19,11 +19,11 @@
    "id": "ndvi",
    "nama": "NDVI (kehijauan vegetasi)",
    "sebelum": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/90cdead8cccade9619eaa92cc3043dbd-ce89d77081bacc8df365ebb30f91f003/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/35e886dec1298074b3c1a572309a78b4-91407ceff4f6c68ea9376eeb640cf741/tiles/{z}/{x}/{y}",
     "label": "NDVI sebelum"
    },
    "sesudah": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/214b6cf86b0a7fd90837916b0d137142-09abf55c95bbc00d3581718649c91a14/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/62fb33431644b0bdc2558b7be28a0686-83c96d996b5f7066a015812f3d6e3df8/tiles/{z}/{x}/{y}",
     "label": "NDVI sesudah"
    }
   },
@@ -31,11 +31,11 @@
    "id": "bsi",
    "nama": "BSI (tanah terbuka)",
    "sebelum": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/c73306a5485858cd0685adcff84c5e60-af70379087efdde280b5664e01067775/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/4d61cdc383b9df10b71fa199786796cc-ea967aa20e73290eeebf12ca8e6f7459/tiles/{z}/{x}/{y}",
     "label": "BSI sebelum"
    },
    "sesudah": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/56cc902e788c88be09aa9b9e4e40c841-48d1e8bc088c7f842df04d42a2758187/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/c97bebeb2244ac8d04331d9ceefe2206-31b757210a597a59cc73c1ea8df6e375/tiles/{z}/{x}/{y}",
     "label": "BSI sesudah"
    }
   },
@@ -43,11 +43,11 @@
    "id": "ndbi",
    "nama": "NDBI (terbangun/tanah kering)",
    "sebelum": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/c60561b0e6ca503af5af937256a42d2a-51325b1451459fa877567ba803c568d1/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/b34a098abd76f17575dfb0e9861f1b8f-ecb29759b3d2fb4cf09aa574261142ab/tiles/{z}/{x}/{y}",
     "label": "NDBI sebelum"
    },
    "sesudah": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/60aba2786cf4ebf666c3808ed9a082a3-663bdfbe7f6ad2942c4eb48d815b963a/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/a7660607ec2cf393a5ba81daf829dd20-264e7106ecd54db13775692a1a7b1ab2/tiles/{z}/{x}/{y}",
     "label": "NDBI sesudah"
    }
   },
@@ -55,11 +55,11 @@
    "id": "mndwi",
    "nama": "MNDWI (air terbuka)",
    "sebelum": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/d10e7cb261a10b87d6dfc3fa519a5a82-85bbe9b7a1cab3616dec82e97a8d00e3/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/c6942fbe99ed873ed22643b61830376f-83f624ddf3278c920698b3661ca5825e/tiles/{z}/{x}/{y}",
     "label": "MNDWI sebelum"
    },
    "sesudah": {
-    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/18b3e0766fca0846acfab21b2eb4f63c-633e506a36257ff871330ddc0a79621a/tiles/{z}/{x}/{y}",
+    "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/beef51286fc40eb132f744e42b707102-ba205074773f581a142358d13b405c80/tiles/{z}/{x}/{y}",
     "label": "MNDWI sesudah"
    }
   }
@@ -68,32 +68,32 @@
   {
    "id": "longsor",
    "nama": "Kandidat longsor (vegetasi hilang di lereng ≥ 15°)",
-   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/b80bcec54f10034df9e40abab1faf8ba-a751f3d70c779d64be9b8cb7ecd083b1/tiles/{z}/{x}/{y}"
+   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/e3e7aadaed1c804132d859402038adfb-0562176f4cae098e6b3252a26f8f187f/tiles/{z}/{x}/{y}"
   },
   {
    "id": "dndvi_anom",
    "nama": "Anomali NDVI terkoreksi musim (merah = berkurang)",
-   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/239c3616b449ef00da5c1b2af01e71a9-045c35b4f024001c0769d7bc8407bf08/tiles/{z}/{x}/{y}"
+   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/5cced7268a2c3ddfef5a818db0c585c6-4f29fd85dad48ba310995ccc892f238b/tiles/{z}/{x}/{y}"
   },
   {
    "id": "dbsi",
    "nama": "Perubahan BSI (cokelat/merah = tanah terbuka bertambah)",
-   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/885a16b2b2bd59f9d4ee8d88e4a4f190-88aa3daf034da927b981ef32eecba8ab/tiles/{z}/{x}/{y}"
+   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/c95ac50bf5ae38ad1de683490eda490e-cfb8fe81e3041c106214ec75bdd7b29b/tiles/{z}/{x}/{y}"
   },
   {
    "id": "dmndwi",
    "nama": "Perubahan MNDWI (merah = air/genangan bertambah)",
-   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/e0e710143f090a7f35727229922fbef9-3b0a46a67581d7c1376581aa23ae8418/tiles/{z}/{x}/{y}"
+   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/dfa67c288bd2cc7227dee8185b11176d-75a5616aa97ba4d9d1171c53a9fc5b36/tiles/{z}/{x}/{y}"
   },
   {
    "id": "dndvi",
    "nama": "Selisih NDVI mentah (tanpa koreksi musim)",
-   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/bd2ae2e9e967714c16b681dd64d29540-e46e498a47f74384fea2c1f5e10baf59/tiles/{z}/{x}/{y}"
+   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/d173ca3b9d28bad7739d2fc0637a362b-5081797cf0d29da1c4e9f3a6c24fb808/tiles/{z}/{x}/{y}"
   },
   {
    "id": "s1_logratio",
    "nama": "Perubahan backscatter Sentinel-1 (dB)",
-   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/44475996ec0b4cd4bcea76474887de51-9034856740d3a82416858c9ce08b9d08/tiles/{z}/{x}/{y}"
+   "url": "https://earthengine.googleapis.com/v1/projects/ee-jessicaflavindetadwik/maps/64960d5855c2aa428c63a9b52ecd6b90-f8ab0377b6edfba76796c7c001f6e276/tiles/{z}/{x}/{y}"
   }
  ]
 }
