@@ -1,9 +1,9 @@
 {
  "contoh": false,
- "diperbarui": "2027-01-01T19:51:17+00:00",
+ "diperbarui": "2027-01-02T06:08:22+00:00",
  "metode": {
   "sebelum": "2026-05-01/2026-08-14",
-  "sesudah": "2026-08-16/2027-01-01",
+  "sesudah": "2026-08-16/2027-01-02",
   "koreksi_musim": "difference-in-differences terhadap periode sama 2025",
   "ambang_dndvi": -0.15,
   "ambang_ndvi_awal": 0.3,
